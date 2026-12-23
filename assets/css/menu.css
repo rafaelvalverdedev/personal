@@ -22,7 +22,6 @@
     color: #10232b;
     font-family: Orbitron, "sans-serif";
     font-weight: 700;
-    
 }
 
 .nav-list.active {
@@ -40,18 +39,18 @@
 }
 
 .menu-button.active {
-    transform: rotate(45deg);
+    transform: rotate(90deg);
     /* Rotaciona para criar o 'x' */
 }
 
 .menu-button:before {
-    content: "...";
+    content: "\2630";
     /* Texto inicial */
     transition: opacity 0.3s;
 }
 
 .menu-button.active:before {
-    content: "+";
+    content: "\2715";
     opacity: 1;
 }
 
