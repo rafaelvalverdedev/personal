@@ -1,60 +1,125 @@
+/* BARRA PRINCIPAL */
 .navbar {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    gap: 10px;
     width: 90%;
 }
 
+/* LOGO */
+.navbar .logo {
+    flex-shrink: 0;
+    z-index: 2;
+}
+
+/* MENU ENTRE LOGO E TOGGLE */
 .nav-list {
-    width: 100%;
-    height: 50px;
+    position: relative;
+
     display: none;
+    flex: 1;
+
+    width: auto;
+    min-width: 0;
+    height: 50px;
+
     flex-direction: row;
-    flex-wrap: wrap;
-    position: absolute;
-    top: 50px;
-    right: 0;
-    background-color: #f6f6f6;
-    text-decoration: none;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: space-around;
 
-    color: #10232b;
-    font-family: Orbitron, "sans-serif";
+    font-family: Orbitron, sans-serif;
     font-weight: 700;
+    font-size: 16px;
+
 }
 
+.nav-list li a {
+    color: #d9efff;
+    text-align: left;
+}
+
+/* MENU ABERTO */
 .nav-list.active {
     display: flex;
 }
 
+/* BOTÃO TOGGLE */
 .menu-button {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 3;
+
     font-size: 24px;
     color: aliceblue;
     font-weight: 900;
+
     background: none;
     border: none;
     cursor: pointer;
-    transition: transform 0.3s, opacity 0.3s;
+
+    transition: transform 0.3s ease;
 }
 
 .menu-button.active {
     transform: rotate(90deg);
-    /* Rotaciona para criar o 'x' */
 }
 
 .menu-button:before {
     content: "\2630";
-    /* Texto inicial */
-    transition: opacity 0.3s;
 }
 
 .menu-button.active:before {
     content: "\2715";
-    opacity: 1;
 }
 
-.menu-button:before,
-.menu-button.active:before {
-    opacity: 1;
+
+
+/* =====================================
+   MENU RESPONSIVO — MOBILE
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        gap: 10px;
+        position: relative;
+    }
+
+    .nav-list {
+        position: absolute;
+
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+
+        width: 100%;
+        height: auto;
+
+        flex-direction: column;
+        flex-wrap: nowrap;
+        align-items: stretch;
+        justify-content: center;
+
+        gap: 5px;
+        padding: 12px;
+
+        box-sizing: border-box;
+
+
+
+        z-index: 1000;
+    }
+
+    .nav-list li a {
+        display: flex;
+        width: 100%;
+        padding: 10px 10px;
+        box-sizing: border-box;
+
+        color: #0a2a41;
+        background: rgba(233, 235, 238, 0.97);
+        border-radius: 12px;
+    }
 }
