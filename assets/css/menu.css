@@ -123,3 +123,112 @@
         border-radius: 12px;
     }
 }
+
+/* =====================================
+   ANIMAÇÕES — CLEAN SCI-FI
+===================================== */
+
+.navbar {
+    --ciano: #00e5ff;
+}
+
+.navbar .nav-list li {
+    list-style: none;
+}
+
+.navbar .nav-list li a {
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    letter-spacing: 1px;
+    padding: 8px 12px;
+    transition: color 0.25s ease, text-shadow 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+/* traço de luz que cresce do centro */
+.navbar .nav-list li a::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 0;
+    height: 1px;
+    background: var(--ciano);
+    box-shadow: 0 0 8px var(--ciano);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.navbar .nav-list li a:hover,
+.navbar .nav-list li a:focus-visible {
+    color: var(--ciano);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.7);
+}
+
+.navbar .nav-list li a:hover::after,
+.navbar .nav-list li a:focus-visible::after {
+    transform: scaleX(1);
+}
+
+/* itens entram um após o outro */
+.nav-list.active li {
+    animation: entrar-item 0.4s ease-out both;
+}
+
+.nav-list.active li:nth-child(2) { animation-delay: 0.06s; }
+.nav-list.active li:nth-child(3) { animation-delay: 0.12s; }
+.nav-list.active li:nth-child(4) { animation-delay: 0.18s; }
+.nav-list.active li:nth-child(5) { animation-delay: 0.24s; }
+
+.menu-button:hover {
+    text-shadow: 0 0 10px var(--ciano);
+}
+
+@keyframes entrar-item {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+        filter: blur(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .navbar .nav-list li a {
+        padding: 12px 16px;
+        border-left: 3px solid var(--ciano);
+    }
+
+    .navbar .nav-list li a::after {
+        display: none;
+    }
+
+    .navbar .nav-list li a:hover,
+    .navbar .nav-list li a:focus-visible,
+    .navbar .nav-list li a:active {
+        color: #0a2a41;
+        text-shadow: none;
+        box-shadow: 0 0 16px rgba(0, 229, 255, 0.75);
+        transform: translateX(6px);
+    }
+}
+
+/* respeita quem prefere menos movimento */
+@media (prefers-reduced-motion: reduce) {
+
+    .nav-list.active li {
+        animation: none;
+    }
+
+    .menu-button,
+    .navbar .nav-list li a,
+    .navbar .nav-list li a::after {
+        transition: none;
+    }
+}
