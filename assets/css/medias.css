@@ -1,40 +1,71 @@
-/* Para telas menores que 600px (smartphones) */
-@media screen and (max-width: 600px) {
-    .img-astronauta {
-        max-width: 350px;
-    }
-
-    section {
-        position: relative;
-        top: 180px;
-    }
-}
-
-
-/* Para telas entre 600px e 900px (tablets) */
+/* Tablet: mantém a navegação horizontal, mas compacta o conteúdo. */
 @media screen and (min-width: 601px) and (max-width: 950px) {
-
-    /* Estilos para tablets */
-    .img-astronauta {
-        max-width: 350px;
-    }
-
-    section {
-        position: relative;
-        background-color: tomato;
-    }
+    .panel { padding-left: 4vw; padding-right: 4vw; gap: 2vw; }
+    .section-esq { width: 52%; }
+    .section-dir { width: 40%; }
+    .img-astronauta { width: min(36vw, 350px); }
+    .section-esq p { font-size: 16px; }
+    .about-layout { grid-template-columns: 1fr 1fr; }
+    .project-grid { gap: 10px; }
+    .project-card { padding: 16px; }
+    .skills-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
 }
 
-/* Para telas entre 900px e 1200px (notebooks e desktops pequenos) */
-@media screen and (min-width: 951px) and (max-width: 2200px) {
-
-    /* Estilos para dispositivos de tamanho médio */
-    .img-astronauta {
-        max-width: 450px;
+/* Mobile: as seções passam a formar uma página vertical com altura natural. */
+@media screen and (max-width: 600px) {
+    html, body {
+        width: 100%; height: auto; min-height: 100%;
+        overflow-x: hidden; overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
     }
+    body { background-attachment: scroll; }
+    #content { display: flex; flex-direction: column; min-height: 100svh; }
+    header { top: 12px; height: 48px; }
+    .horizontal-container {
+        display: flex; flex-direction: column; width: 100%; height: auto;
+        min-height: 0; transform: none !important; transition: none;
+    }
+    .panel {
+        flex: 0 0 auto; width: 100%; min-width: 0; height: auto; min-height: 100svh;
+        padding: 100px 22px 65px; overflow: visible;
+        display: flex; flex-direction: column; align-items: stretch;
+        justify-content: center; gap: 24px;
+    }
+    .home { min-height: 100svh; justify-content: center; }
+    .hero-copy, .section-esq { width: 100%; max-width: none; }
+    .section-esq h1 { font-size: clamp(30px, 9vw, 42px); }
+    .section-esq h1 img { width: min(190px, 55%); }
+    .section-esq h2 { font-size: clamp(21px, 6vw, 27px); }
+    .section-esq p { margin: 15px 0 22px; font-size: 16px; line-height: 1.65; }
+    .hero-actions { align-items: stretch; }
+    .action-link { flex: 1 1 100%; }
+    .section-dir { width: 100%; }
+    .img-astronauta { width: min(70vw, 290px); max-height: 34vh; object-fit: contain; }
+    .content-panel { justify-content: flex-start; gap: 20px; }
+    .section-heading h2 { font-size: clamp(29px, 8vw, 38px); }
+    .section-intro { font-size: 15px; }
+    .about-layout { grid-template-columns: 1fr; gap: 12px; }
+    .about-main { padding: 20px; }
+    .about-highlights { gap: 10px; }
+    .highlight-card { padding: 15px; }
+    .project-grid { grid-template-columns: 1fr; gap: 12px; }
+    .project-card { min-height: 0; padding: 20px; }
+    .skills-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+    .skill-card { min-height: 0; padding: 15px 12px; }
+    .skill-card p { min-height: 0; font-size: 12px; }
+    .tag-list span { font-size: 10px; }
+    .contact-panel { justify-content: center; }
+    .contact-content { padding: 25px 18px; }
+    .contact-links { flex-direction: column; }
+    .contact-links a { width: 100%; }
+    .logogithub { bottom: 10px; left: 10px; }
+    .logogithub img { width: 34px; height: 34px; }
+    footer { padding-left: 55px; font-size: 10px; }
 }
 
-/* Para impressão */
-@media print {
-    /* Estilos para impressão */
+/* Telas muito estreitas */
+@media screen and (max-width: 360px) {
+    .panel { padding-left: 16px; padding-right: 16px; }
+    .skills-grid { grid-template-columns: 1fr; }
+    .hero-actions { flex-direction: column; }
 }
