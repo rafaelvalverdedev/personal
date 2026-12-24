@@ -56,16 +56,10 @@
         background-attachment: scroll;
     }
 
-    #content {
-        display: flex;
-        flex-direction: column;
-        min-height: 100svh;
-        position: relative;
-    }
-
     header {
         top: 12px;
         height: 48px;
+            z-index: 2;
     }
 
     .horizontal-container {

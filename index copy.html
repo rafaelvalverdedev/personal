@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rafael Valverde — Desenvolvedor Full Stack e Designer">
+    <meta name="theme-color" content="#202c39">
+    <link rel="stylesheet" href="assets/css/estrelas.css">
+    <link rel="stylesheet" href="assets/css/loader.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/menu.css">
+    <link rel="stylesheet" href="assets/css/medias.css">
+    <link rel="stylesheet" href="assets/css/animacoes.css">
+    <title>Rafael Valverde — Desenvolvedor Full Stack</title>
+</head>
+<body id="container-estrelas">
+    <div id="loader"><h1 class="carregando">Carregando...</h1></div>
+
+    <div id="content">
+        <svg id="nomeRafael" width="80%" height="100%" viewBox="0 0 857 151"
+             stroke="#e0f006" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+            <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle">Rafael Valverde</text>
+        </svg>
+
+        <div class="logogithub" id="logogithub">
+            <a href="https://github.com/rafaelvalverdedev/" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Rafael">
+                <img src="assets/images/logogithub.png" alt="GitHub">
+            </a>
+        </div>
+
+        <header>
+            <nav class="navbar" aria-label="Navegação principal">
+                <div class="logo">
+                    <a href="#home" onclick="goToSection(0); return false;">&lt;RAFA<span class="barra_logo">/</span>&gt;</a>
+                </div>
+                <ul class="nav-list">
+                    <li><a href="#home" onclick="goToSection(0)">Início</a></li>
+                    <li><a href="#sobre" onclick="goToSection(1)">Sobre</a></li>
+                    <li><a href="#projetos" onclick="goToSection(2)">Projetos</a></li>
+                    <li><a href="#habilidades" onclick="goToSection(3)">Habilidades</a></li>
+                    <li><a href="#contato" onclick="goToSection(4)">Contato</a></li>
+                </ul>
+                <button id="menuButton" class="menu-button" type="button" aria-label="Abrir menu" aria-expanded="false"></button>
+            </nav>
+        </header>
+
+        <main class="horizontal-container" id="horizontal">
+            <!-- 01 — INÍCIO -->
+            <section class="panel" id="home" aria-labelledby="home-title">
+                <div class="section-dir">
+                    <img src="assets/images/astronaut2.png" id="movableImage" class="img-astronauta" alt="Ilustração de astronauta">
+                </div>
+                <div class="section-esq">
+                    <h1 id="home-title"><img src="assets/images/helloworld.png" alt="Hello World"><br>Sou Rafael Valverde</h1>
+                    <h2>Desenvolvedor Full Stack e Designer</h2>
+                    <p><strong>Apaixonado</strong> por criar soluções digitais inovadoras e funcionais. Com interesse em design de interfaces e desenvolvimento de sistemas completos, busco equilibrar estética, usabilidade e performance para transformar ideias em experiências digitais.</p>
+                    <div class="hero-actions">
+                        <a class="action-link primary" href="#projetos" onclick="goToSection(2)">Conheça meus projetos</a>
+                        <a class="action-link secondary" href="#contato" onclick="goToSection(4)">Entre em contato</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 02 — SOBRE -->
+            <section class="panel content-panel" id="sobre" aria-labelledby="sobre-title">
+                <div class="section-heading">
+                    <p class="eyebrow">UM POUCO SOBRE MIM</p>
+                    <h2 id="sobre-title">Sobre <span>mim</span></h2>
+                    <p class="section-intro">Tecnologia, criatividade e aprendizado contínuo.</p>
+                </div>
+                <div class="about-layout">
+                    <article class="glass-card about-main">
+                        <h3>Olá, prazer!</h3>
+                        <p>Sou Rafael Valverde, desenvolvedor Full Stack e designer. Gosto de trabalhar na construção de experiências digitais, desde a concepção visual de uma interface até a implementação das funcionalidades que fazem tudo funcionar.</p>
+                        <p>Valorizo código organizado, interfaces intuitivas, atenção aos detalhes e soluções que atendam às necessidades reais de quem utiliza o produto.</p>
+                    </article>
+                    <div class="about-highlights">
+                        <article class="glass-card highlight-card">
+                            <span class="highlight-symbol">01</span>
+                            <h3>Design e experiência</h3>
+                            <p>Interfaces claras, consistentes e pensadas para as pessoas.</p>
+                        </article>
+                        <article class="glass-card highlight-card">
+                            <span class="highlight-symbol">02</span>
+                            <h3>Desenvolvimento</h3>
+                            <p>Construção de soluções funcionais, responsivas e bem estruturadas.</p>
+                        </article>
+                        <article class="glass-card highlight-card">
+                            <span class="highlight-symbol">03</span>
+                            <h3>Evolução contínua</h3>
+                            <p>Aprendizado constante e busca por boas práticas de desenvolvimento.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 03 — PROJETOS -->
+            <section class="panel content-panel" id="projetos" aria-labelledby="projetos-title">
+                <div class="section-heading">
+                    <p class="eyebrow">TRABALHOS E EXPERIMENTOS</p>
+                    <h2 id="projetos-title">Meus <span>projetos</span></h2>
+                    <p class="section-intro">Uma seleção de trabalhos que demonstra minha evolução e minhas habilidades.</p>
+                </div>
+                <div class="project-grid">
+                    <article class="glass-card project-card">
+                        <div class="project-number">PROJETO 01</div>
+                        <h3>Projeto em destaque</h3>
+                        <p>Insira aqui uma descrição objetiva do problema, da solução desenvolvida e do resultado alcançado.</p>
+                        <div class="tag-list"><span>Tecnologia</span><span>Front-end</span></div>
+                        <div class="project-links"><a href="https://github.com/rafaelvalverdedev/" target="_blank" rel="noopener noreferrer">Código no GitHub ↗</a></div>
+                    </article>
+                    <article class="glass-card project-card">
+                        <div class="project-number">PROJETO 02</div>
+                        <h3>Aplicação web</h3>
+                        <p>Apresente aqui outra aplicação, destacando as funcionalidades implementadas e as decisões técnicas.</p>
+                        <div class="tag-list"><span>Tecnologia</span><span>Back-end</span></div>
+                        <div class="project-links"><a href="https://github.com/rafaelvalverdedev/" target="_blank" rel="noopener noreferrer">Código no GitHub ↗</a></div>
+                    </article>
+                    <article class="glass-card project-card">
+                        <div class="project-number">PROJETO 03</div>
+                        <h3>Interface e experiência</h3>
+                        <p>Use este espaço para mostrar um trabalho de interface, protótipo ou experiência digital.</p>
+                        <div class="tag-list"><span>UI</span><span>Design</span></div>
+                        <div class="project-links"><a href="https://github.com/rafaelvalverdedev/" target="_blank" rel="noopener noreferrer">Código no GitHub ↗</a></div>
+                    </article>
+                </div>
+                <p class="content-note">Os cards acima são modelos de conteúdo: substitua nomes, descrições, tecnologias e links pelos seus projetos reais.</p>
+            </section>
+
+            <!-- 04 — HABILIDADES -->
+            <section class="panel content-panel" id="habilidades" aria-labelledby="habilidades-title">
+                <div class="section-heading">
+                    <p class="eyebrow">FERRAMENTAS DO MEU UNIVERSO</p>
+                    <h2 id="habilidades-title">Minhas <span>habilidades</span></h2>
+                    <p class="section-intro">Áreas que podem ser detalhadas com as tecnologias que você utiliza.</p>
+                </div>
+                <div class="skills-grid">
+                    <article class="glass-card skill-card"><span class="skill-icon">&lt;/&gt;</span><h3>Front-end</h3><p>Estrutura, estilo e interatividade das interfaces.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+                    <article class="glass-card skill-card"><span class="skill-icon">{ }</span><h3>Back-end</h3><p>Regras de negócio, lógica e integração de sistemas.</p><div class="tag-list"><span>Adicionar tecnologias</span></div></article>
+                    <article class="glass-card skill-card"><span class="skill-icon">▤</span><h3>Banco de dados</h3><p>Persistência, organização e consulta de informações.</p><div class="tag-list"><span>Adicionar tecnologias</span></div></article>
+                    <article class="glass-card skill-card"><span class="skill-icon">✧</span><h3>Design e ferramentas</h3><p>Prototipação, colaboração e fluxo de desenvolvimento.</p><div class="tag-list"><span>Adicionar ferramentas</span></div></article>
+                </div>
+                <p class="content-note">HTML, CSS e JavaScript aparecem como base de front-end; complete as demais categorias conforme sua experiência real.</p>
+            </section>
+
+            <!-- 05 — CONTATO -->
+            <section class="panel content-panel contact-panel" id="contato" aria-labelledby="contato-title">
+                <div class="contact-content glass-card">
+                    <p class="eyebrow">VAMOS CONVERSAR?</p>
+                    <h2 id="contato-title">Vamos criar algo <span>incrível?</span></h2>
+                    <p>Estou aberto a conversar sobre projetos, oportunidades e ideias. Entre em contato pelos canais abaixo.</p>
+                    <div class="contact-links">
+                        <a href="https://github.com/rafaelvalverdedev/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="#" aria-label="Adicionar link do LinkedIn">LinkedIn — adicionar link</a>
+                        <a href="mailto:seuemail@exemplo.com">E-mail — substituir endereço</a>
+                    </div>
+                    <p class="content-note">Substitua o endereço de e-mail e o link do LinkedIn pelos seus contatos.</p>
+                </div>
+            </section>
+        </main>
+
+        
+        <footer><p>© <span id="year"></span> Rafael Valverde · Desenvolvido com dedicação.</p></footer>
+    </div>
+
+    <script src="assets/js/estrelas.js" defer></script>
+    <script src="assets/js/loadpage.js" defer></script>
+    <script src="assets/js/astronauta.js" defer></script>
+    <script src="assets/js/scroll.js" defer></script>
+    <script src="assets/js/menu.js" defer></script>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
